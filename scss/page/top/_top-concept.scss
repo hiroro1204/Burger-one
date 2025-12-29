@@ -1,0 +1,81 @@
+@use "../../global" as g;
+
+/*!
+page > top > top-concept
+------------------------------
+*/
+
+.top-concept-title {
+  margin-bottom: 24px;
+
+  @include g.mq(lg) {
+    margin-bottom: 40px;
+  }
+}
+
+.top-concept-content {
+  display: grid;
+  gap: 24px;
+
+  @include g.mq(lg) {
+    grid-template-columns: 413px 1fr;
+    gap: 69px;
+  }
+}
+
+.top-concept-content-image {
+  padding-left: 8.3%;
+
+  @include g.mq(lg) {
+    padding-left: 0;
+    grid-column: 2 / 3;
+  }
+
+  img {
+    scale: 0;
+  }
+}
+
+.top-concept-copy {
+  @include g.mq(lg) {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+    align-self: end;
+  }
+}
+
+.top-concept-copy-catchphrase {
+  font-family: var(--font-family-noto);
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 1.75;
+  letter-spacing: 0.06em;
+  color: var(--color-primary);
+
+  @include g.mq(lg) {
+    font-size: 36px;
+    line-height: 1.67;
+  }
+}
+
+.top-concept-copy-lead {
+  margin-top: 14px;
+  font-size: 64px;
+  font-weight: 300;
+  line-height: 1;
+  letter-spacing: 0.08em;
+  color: var(--color-primary);
+
+  @include g.mq(lg) {
+    margin-top: 20px;
+    font-size: 84px;
+  }
+}
+
+.top-concept-copy-description {
+  margin-top: 32px;
+
+  @include g.mq() {
+    margin-top: 40px;
+  }
+}

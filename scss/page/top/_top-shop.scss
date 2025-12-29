@@ -1,0 +1,95 @@
+@use "../../global" as g;
+
+/*!
+page > top > top-shop
+------------------------------
+*/
+
+.top-shop {
+  background-color: var(--color-white);
+}
+
+.top-shop-content {
+  margin-top: 40px;
+
+  @include g.mq() {
+    margin-top: 64px;
+    width: 90%;
+    max-width: 1080px;
+    margin-inline: auto;
+    display: flex;
+    align-items: center;
+    gap: 32px;
+  }
+
+  @include g.mq(lg) {
+    gap: 64px;
+  }
+}
+
+.top-shop-content-image {
+  aspect-ratio: 120 / 67;
+
+  @include g.mq() {
+    width: 50%;
+    max-width: 540px;
+  }
+
+  img {
+    @include g.mq() {
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+}
+
+.top-shop-content-info {
+  width: 90%;
+  margin: 19px auto 0;
+  display: grid;
+  gap: 16px;
+
+  @include g.mq() {
+    max-width: 396px;
+    width: 50%;
+    margin: 0 auto 0 0;
+  }
+}
+
+.top-shop-content-info-title {
+  font-size: 20px;
+  font-family: var(--font-family-noto);
+  font-weight: 500;
+  line-height: 1.75;
+  letter-spacing: 0.08em;
+
+  @include g.mq(lg) {
+    font-size: 24px;
+  }
+}
+
+.top-shop-content-info-description {
+  font-size: 14px;
+
+  @include g.mq(lg) {
+    font-size: 16px;
+  }
+}
+
+.top-shop-content-info-contact {
+  font-family: var(--font-family-noto);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 2;
+  letter-spacing: 0.08em;
+  display: grid;
+
+  @include g.mq() {
+    font-size: 16px;
+  }
+}
+
+.top-shop-content-info-address,
+.top-shop-content-info-phone {
+  width: fit-content;
+}

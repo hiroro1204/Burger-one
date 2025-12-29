@@ -1,0 +1,56 @@
+@use "../../global" as g;
+
+/*!
+page > top > top-menu
+------------------------------
+*/
+
+.top-menu {
+  padding-top: 64px;
+
+  @include g.mq() {
+    padding-top: 120px;
+  }
+}
+
+.top-menu-list {
+  padding-top: 40px;
+  display: grid;
+  gap: 32px;
+
+  @include g.mq() {
+    gap: 56px 62px;
+    grid-template-columns: repeat(2, 1fr);
+    width: 90%;
+    max-width: 1080px;
+    margin-inline: auto;
+    padding-top: 63px;
+  }
+}
+
+.top-menu-item-image {
+  aspect-ratio: 180 / 119;
+}
+
+.top-menu-item-content {
+  margin-top: 20px;
+  padding-inline: 18px;
+
+  @include g.mq() {
+    padding-inline: 0;
+  }
+}
+
+.top-menu-item-meta {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.top-menu-item-title,
+.top-menu-item-price {
+  font-size: 26px;
+  font-weight: 300;
+  line-height: 1.73;
+  letter-spacing: 0.08em;
+}
