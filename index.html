@@ -1,36 +1,316 @@
 <!DOCTYPE html>
 <html lang="ja">
-    <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width,initial-scale=1" />
-        <title>コーディングテンプレート</title>
-        <meta name="description" content="ページの説明" />
-        <meta name="format-detection" content="telephone=no" />
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>
+      Burger one | この一口でみんなを笑顔に！原宿のハンバーガーショップ
+    </title>
+    <meta
+      name="description"
+      content="Burger oneは原宿にあるハンバーガーショップです。「この一口でみんなを笑顔に！」をコンセプトに、こだわりのハンバーガーやセットメニューをご提供しています。原宿本店でお待ちしております。"
+    />
+    <!-- noindex -->
+    <meta name="robots" content="noindex" />
+    <meta name="format-detection" content="telephone=no" />
 
-        <!-- favicon/webclipicon -->
-        <link rel="icon" href="img/favicon.ico" />
-        <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
-        <link rel="apple-touch-icon" href="img/webclip.png" />
+    <!-- favicon/webclipicon -->
+    <link rel="icon" href="/img/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/img/favicon.ico" />
+    <link rel="apple-touch-icon" href="/img/webclip.png" sizes="180x180" />
 
-        <!-- ogp -->
-        <meta property="og:site_name" content="サイト名" />
-        <meta property="og:url" content="URL" />
-        <meta property="og:type" content="website or article" />
-        <meta property="og:title" content="ページのタイトル" />
-        <meta property="og:description" content="ページの説明" />
-        <meta property="og:image" content="URL" />
-        <meta property="og:locale" content="ja_JP" />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:description" content="ページの説明" />
-        <meta name="twitter:image:src" content="URL" />
+    <!-- ogp -->
+    <meta property="og:site_name" content="Burger one" />
+    <meta property="og:url" content="https://hiron-folio.com/portfolio/lp/" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Burger one | この一口でみんなを笑顔に！原宿のハンバーガーショップ"
+    />
+    <meta
+      property="og:description"
+      content="Burger oneは原宿にあるハンバーガーショップです。「この一口でみんなを笑顔に！」をコンセプトに、こだわりのハンバーガーやセットメニューをご提供しています。原宿本店でお待ちしております。"
+    />
+    <meta
+      property="og:image"
+      content="https://hiron-folio.com/portfolio/lp/img/ogp.png"
+    />
+    <meta property="og:locale" content="ja_JP" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Burger one | この一口でみんなを笑顔に！原宿のハンバーガーショップ"
+    />
+    <meta
+      name="twitter:description"
+      content="Burger oneは原宿にあるハンバーガーショップです。「この一口でみんなを笑顔に！」をコンセプトに、こだわりのハンバーガーやセットメニューをご提供しています。"
+    />
+    <meta
+      name="twitter:image"
+      content="https://hiron-folio.com/portfolio/lp/img/ogp.png"
+    />
 
-        <!-- css -->
-        <link rel="stylesheet" href="css/style.css" />
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap"
+      rel="stylesheet"
+    />
 
-        <!-- js -->
-        <script src="js/main.js" defer></script>
-    </head>
-    <body>
-        <h1>コーディングテンプレート</h1>
-    </body>
+    <!-- css -->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- js -->
+    <script src="js/vendor/gsap.min.js" defer></script>
+    <script src="js/vendor/ScrollTrigger.min.js" defer></script>
+    <script type="module" src="js/main.js"></script>
+  </head>
+  <body>
+    <div class="top-kv">
+      <h1 class="top-kv-logo">
+        <img
+          class="js-kv-logo"
+          src="img/logo.png"
+          alt="Burger one"
+          width="1132"
+          height="539"
+        />
+      </h1>
+    </div>
+
+    <main class="top-main">
+      <section class="top-concept l-container u-pt">
+        <div class="top-concept-title u-text-center">
+          <h2 class="c-title">Concept</h2>
+        </div>
+        <div class="top-concept-content">
+          <div class="top-concept-content-image">
+            <img
+              class="js-concept-image"
+              src="img/image_hamburger.png"
+              alt="Concept Image"
+              width="580"
+              height="400"
+            />
+          </div>
+          <div class="top-concept-copy">
+            <p class="top-concept-copy-catchphrase">
+              <span class="u-text-block">この一口で </span
+              ><span class="u-text-block">みんなを笑顔に！</span>
+            </p>
+            <p class="top-concept-copy-lead">Burger one!</p>
+            <p class="top-concept-copy-description">
+              <span class="u-text-block"
+                >親譲りの無鉄砲で小供の時から損ばかりしている。小学校に居る時分学校の二階から飛び降りて一週間ほど腰を抜かした事がある。</span
+              >
+              <span class="u-text-block"
+                >なぜそんな無闇をしたと聞く人があるかも知れぬ。別段深い理由でもない。</span
+              >
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="top-menu">
+        <div class="top-menu-title u-text-center">
+          <h2 class="c-title">Menu</h2>
+        </div>
+        <div class="top-menu-content">
+          <ul class="top-menu-list">
+            <li class="top-menu-item">
+              <article class="top-menu-item-article">
+                <div class="top-menu-item-image">
+                  <img
+                    src="img/image_menu_01.jpg"
+                    alt="Burger one Burger"
+                    width="1018"
+                    height="676"
+                  />
+                </div>
+                <div class="top-menu-item-content">
+                  <div class="top-menu-item-meta">
+                    <h3 class="top-menu-item-title">Burger one Burger</h3>
+                    <p class="top-menu-item-price">¥800</p>
+                  </div>
+                  <p class="top-menu-item-description">
+                    <span class="u-text-block-pc"
+                      >親譲りの無鉄砲で小供の時から損ばかりしている。</span
+                    >
+                    <span class="u-text-block-pc"
+                      >小学校に居る時分学校の二階から飛び降りて一週間ほど腰を抜かした事がある。
+                      なぜそんな無闇をしたと聞く人があるかも知れぬ。別段深い理由でもない。</span
+                    >
+                  </p>
+                </div>
+              </article>
+            </li>
+            <li class="top-menu-item">
+              <article class="top-menu-item-article">
+                <div class="top-menu-item-image">
+                  <img
+                    src="img/image_menu_02.jpg"
+                    alt="Potato set"
+                    width="1018"
+                    height="676"
+                  />
+                </div>
+                <div class="top-menu-item-content">
+                  <div class="top-menu-item-meta">
+                    <h3 class="top-menu-item-title">Potato set</h3>
+                    <p class="top-menu-item-price">¥1,200</p>
+                  </div>
+                  <p class="top-menu-item-description">
+                    <span class="u-text-block-pc"
+                      >親譲りの無鉄砲で小供の時から損ばかりしている。</span
+                    >
+                    <span class="u-text-block-pc"
+                      >小学校に居る時分学校の二階から飛び降りて一週間ほど腰を抜かした事がある。
+                      なぜそんな無闇をしたと聞く人があるかも知れぬ。別段深い理由でもない。</span
+                    >
+                  </p>
+                </div>
+              </article>
+            </li>
+            <li class="top-menu-item">
+              <article class="top-menu-item-article">
+                <div class="top-menu-item-image">
+                  <img
+                    src="img/image_menu_03.jpg"
+                    alt="Burger one set"
+                    width="1018"
+                    height="676"
+                  />
+                </div>
+                <div class="top-menu-item-content">
+                  <div class="top-menu-item-meta">
+                    <h3 class="top-menu-item-title">Burger one set</h3>
+                    <p class="top-menu-item-price">¥1,600</p>
+                  </div>
+                  <p class="top-menu-item-description">
+                    <span class="u-text-block-pc"
+                      >親譲りの無鉄砲で小供の時から損ばかりしている。</span
+                    >
+                    <span class="u-text-block-pc"
+                      >小学校に居る時分学校の二階から飛び降りて一週間ほど腰を抜かした事がある。
+                      なぜそんな無闇をしたと聞く人があるかも知れぬ。別段深い理由でもない。</span
+                    >
+                  </p>
+                </div>
+              </article>
+            </li>
+            <li class="top-menu-item">
+              <article class="top-menu-item-article">
+                <div class="top-menu-item-image">
+                  <img
+                    src="img/image_menu_04.jpg"
+                    alt="Vegetable sandwich"
+                    width="1018"
+                    height="676"
+                  />
+                </div>
+                <div class="top-menu-item-content">
+                  <div class="top-menu-item-meta">
+                    <h3 class="top-menu-item-title">Vegetable sandwich</h3>
+                    <p class="top-menu-item-price">¥750</p>
+                  </div>
+                  <p class="top-menu-item-description">
+                    <span class="u-text-block-pc"
+                      >親譲りの無鉄砲で小供の時から損ばかりしている。</span
+                    >
+                    <span class="u-text-block-pc"
+                      >小学校に居る時分学校の二階から飛び降りて一週間ほど腰を抜かした事がある。
+                      なぜそんな無闇をしたと聞く人があるかも知れぬ。別段深い理由でもない。</span
+                    >
+                  </p>
+                </div>
+              </article>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <div class="top-separator u-mt"></div>
+
+      <section class="top-shop u-ptb">
+        <div class="top-shop-title u-text-center">
+          <h2 class="c-title">Shop</h2>
+        </div>
+        <div class="top-shop-content">
+          <div class="top-shop-content-image">
+            <img
+              src="img/image_shop.jpg"
+              alt="Shop Image"
+              width="1080"
+              height="600"
+            />
+          </div>
+          <section class="top-shop-content-info">
+            <h3 class="top-shop-content-info-title">Burger one原宿本店</h3>
+            <p class="top-shop-content-info-description">
+              親譲りの無鉄砲で小供の時から損ばかりしてる。小学校に居る時分学校の二階から飛び降りて。親譲りの無鉄砲で小供の時から損ばかりしてる。小学校に居る時分学校の二階から飛び降りて。
+            </p>
+            <div class="top-shop-content-info-contact">
+              <span class="top-shop-content-info-address">
+                〒012-3456 東京都渋谷区ABC
+              </span>
+              <a href="tel:03-1234-5678" class="top-shop-content-info-phone"
+                >TEL 012-345-6789</a
+              >
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <footer class="top-footer">
+        <div class="top-footer-inner l-container u-ptb">
+          <div class="top-footer-logo">
+            <img
+              src="img/logo_footer.png"
+              alt="Burger one"
+              width="1132"
+              height="539"
+            />
+          </div>
+          <p class="top-footer-info">
+            <span class="u-text-block">株式会社Burger one</span>
+            <span class="u-text-block">〒012-3456 東京都渋谷区ABC</span>
+            <a
+              href="tel:012-345-6789"
+              class="u-text-block top-footer-info-phone"
+              >TEL 012-345-6789</a
+            >
+          </p>
+          <div class="top-footer-sns">
+            <ul class="top-footer-sns-list">
+              <li class="top-footer-sns-item">
+                <a href="https://x.com/" class="top-footer-sns-item-link">
+                  Twitter
+                </a>
+              </li>
+              <li class="top-footer-sns-item">
+                <a
+                  href="https://www.instagram.com/"
+                  class="top-footer-sns-item-link"
+                >
+                  Instagram
+                </a>
+              </li>
+              <li class="top-footer-sns-item">
+                <a
+                  href="https://www.facebook.com/"
+                  class="top-footer-sns-item-link"
+                >
+                  Facebook
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="top-footer-copyright">
+          <small>© 2021 Burger one, inc.</small>
+        </div>
+      </footer>
+    </main>
+  </body>
 </html>

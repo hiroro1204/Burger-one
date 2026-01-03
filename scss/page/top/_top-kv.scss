@@ -4,3 +4,47 @@
 page > top > top-kv
 ------------------------------
 */
+.top-kv {
+  // デザインカンプの基準値
+  --design-sp-width: 360px;
+  --design-pc-width: 1366px;
+  --design-pc-height: 768px;
+
+  // ロゴのデザインカンプ値
+  --logo-width-sp: 314px;
+  --logo-width-pc: 566px;
+  --logo-position-top-pc: 57px;
+  --logo-position-left-pc: 35px;
+
+  height: 100dvh;
+  background-image: url("../img/kv_sp.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  position: relative;
+
+  @include g.mq() {
+    background-image: url("../img/kv_pc.jpg");
+  }
+}
+
+.top-kv-logo {
+  width: calc(var(--logo-width-sp) / var(--design-sp-width) * 100%);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+
+  @include g.mq() {
+    width: calc(var(--logo-width-pc) / var(--design-pc-width) * 100%);
+    top: calc(var(--logo-position-top-pc) / var(--design-pc-height) * 100%);
+    left: calc(var(--logo-position-left-pc) / var(--design-pc-width) * 100%);
+    translate: 0 0;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+}

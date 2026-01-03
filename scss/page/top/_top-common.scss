@@ -4,3 +4,22 @@
 page > top > top-common
 ------------------------------
 */
+.top-main {
+  background-color: var(--color-bg);
+}
+
+.top-separator {
+  width: 100%;
+  height: 226px;
+  margin-top: 64px;
+  background-image: url("../img/image_separate_sp.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  @include g.mq(lg) {
+    margin-top: 93px;
+    background-image: url("../img/image_separate_pc.jpg");
+    height: 496px;
+  }
+}
