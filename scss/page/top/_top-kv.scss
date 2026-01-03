@@ -46,14 +46,5 @@ page > top > top-kv
     display: block;
     width: 100%;
     height: auto;
-    // ロゴ画像の初期状態を非表示（右から左へ表示アニメーション用）
-    clip-path: inset(0 100% 0 0);
-    // クリップパスのトランジション（アニメーション）
-    transition: clip-path 0.8s ease-out;
-  }
-
-  // ロゴ画像が読み込まれたらクリップパスを0%にする
-  &.is-loaded img {
-    clip-path: inset(0 0% 0 0);
   }
 }

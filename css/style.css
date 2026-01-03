@@ -479,11 +479,6 @@ page > top > top-kv
   display: block;
   width: 100%;
   height: auto;
-  clip-path: inset(0 100% 0 0);
-  transition: clip-path 0.8s ease-out;
-}
-.top-kv-logo.is-loaded img {
-  clip-path: inset(0 0% 0 0);
 }
 
 /*!
@@ -520,7 +515,9 @@ page > top > top-concept
   }
 }
 .top-concept-content-image img {
-  scale: 0;
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 @media screen and (min-width: 1080px) {
