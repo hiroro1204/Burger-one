@@ -31,6 +31,7 @@ layout > footer
   line-height: 2.33;
   letter-spacing: 0.08em;
   text-align: center;
+  font-style: normal; // address要素のデフォルトの斜体をリセット
 
   @include g.mq() {
     text-align: left;
@@ -39,6 +40,27 @@ layout > footer
   @include g.mq(lg) {
     font-size: 14px;
     line-height: 2;
+  }
+
+  // 子要素のスタイル
+  > * {
+    display: block;
+    line-height: inherit;
+  }
+
+  &-company,
+  &-address,
+  &-phone {
+    display: block;
+  }
+
+  &-phone {
+    color: inherit;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
   }
 }
 
