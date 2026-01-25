@@ -24,13 +24,12 @@ HTML / SCSS / JavaScript
 - SCSS をセクションごとに分割し、保守性の高いクラス設計
 - JavaScript を機能ごとにモジュール化し、保守性を向上
 - レスポンシブ対応（SP・PC）
-- clip-path を使った画像表示アニメーション
-- ScrollTrigger を使ったスクロール連動アニメーション
 
 ## 🧭 開発環境（概要）
 
-### 推奨エディターと拡張機能（Cursor / VS Code）
+### 使用したエディターと拡張機能
 
+- **Cursor**
 - **Live Sass Compiler**：SCSS のリアルタイムコンパイル
 - **Prettier**：HTML / SCSS / JS / JSON 等のコード整形
 - **Live Server**：ローカル開発サーバーでのリアルタイムプレビュー・実機確認
