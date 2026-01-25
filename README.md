@@ -2,7 +2,7 @@
 
 # 🍔 Burger one（架空サイト）
 
-**🔗 デモ URL:** https://hiron-folio.com/portfolio/lp/
+**🔗 デモ URL:** https://hiron-folio.com/portfolio/lp/burger-one/
 
 原宿のハンバーガーショップ「Burger one」のランディングページ。「この一口でみんなを笑顔に！」をコンセプトに、提供デザインをもとに静的サイトとして構築。
 
